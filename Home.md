@@ -1,4 +1,4 @@
-# Welcome to the official MaSzyna project Wiki!
+# Welcome
 This encyclopaedia is intended for anyone who would like to start their adventure with creating a Simulator.
 Here you will find descriptions of the entire Simulator ecosystem: directory hierarchies, file formats and the dependencies between them. You will learn which programmes you can use to edit files and discover tools that will make your experience more enjoyable.
 
