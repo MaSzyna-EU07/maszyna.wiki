@@ -1,5 +1,5 @@
 1. Basics
-  1.1 [Simulator filesystem](https://github.com/MaSzyna-EU07/maszyna/wiki/Simulator-filesystem)
+    1. [Simulator filesystem](https://github.com/MaSzyna-EU07/maszyna/wiki/Simulator-filesystem)
 2. Environmental aspects
 3. 3D models
 4. Materials / textures
