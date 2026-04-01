@@ -1,3 +1,5 @@
+# Index
+
 1. Basics
     1. [Simulator filesystem](https://github.com/MaSzyna-EU07/maszyna/wiki/Simulator-filesystem)
     2. [Simulator file formats](https://github.com/MaSzyna-EU07/maszyna/wiki/File-formats-list)
