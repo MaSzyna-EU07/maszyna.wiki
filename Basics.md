@@ -1,4 +1,3 @@
-# Basics
 - Standards for creating add-ons
 - Simulator file system
 - List of file formats
