@@ -1,0 +1,105 @@
+This table lists all the file types used by the simulator, along with a brief explanation of their purpose and links to articles providing a detailed description of their formats.
+
+<table><thead>
+  <tr>
+    <th>Format</th>
+    <th>Purpose</th>
+    <th>File type</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td colspan="3">3D models </td>
+  </tr>
+  <tr>
+    <td>.t3d</td>
+    <td>It describes a 3D model. This is a developer format that can be edited using simple tools (Notepad)</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.e3d</td>
+    <td>It describes a 3D model. It is generated automatically from a T3D file. This is a working format containing the same data as its T3D counterpart, but optimised for maximum loading efficiency.</td>
+    <td>binary</td>
+  </tr>
+  <tr>
+    <td colspan="3">Vehicles </td>
+  </tr>
+  <tr>
+    <td>.mmd</td>
+    <td>Describes multimedia (e.g. sounds, exterior model, interior models) and interactive elements inside and outside the vehicle</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.fiz</td>
+    <td>It describes the vehicle’s traction characteristics and other physical parameters</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td colspan="3">Sceneries </td>
+  </tr>
+  <tr>
+    <td>.scn</td>
+    <td>The main scenery file. It contains scenery descriptions for the starter set, references to modules, and train set definitions.</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.scm</td>
+    <td>A scenery component file (module) containing a logically distinct part of the scenery (e.g. just the tracks, just the trees, etc.)</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.ctr</td>
+    <td>It contains definitions of events that control the flow of the scenario.</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.inc</td>
+    <td>Contains a parameterised set of objects inserted into the scene, typically serving as a container for a static model</td>
+    <td>binary</td>
+  </tr>
+  <tr>
+    <td>.sbt</td>
+    <td>A file containing an optimised terrain mesh for the scenario (sectorisation, meshes grouped into larger clusters). Generated automatically when the scenery is loaded.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="3">Materials / textures </td>
+  </tr>
+  <tr>
+    <td>.mat</td>
+    <td>Material definition file</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.tga</td>
+    <td>Texture file</td>
+    <td>binary</td>
+  </tr>
+  <tr>
+    <td>.dds</td>
+    <td>Compressed texture file<br>These files in the package are vertically flipped and compressed using the BC3 algorithm for RGBA textures and the BC1 algorithm for RGB textures</td>
+    <td>binary</td>
+  </tr>
+  <tr>
+    <td colspan="3">Other</td>
+  </tr>
+  <tr>
+    <td>.py</td>
+    <td>A Python script, for example, drawing a screen in a locomotive or rendering a generated texture</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.ttf .otf</td>
+    <td>Font files (often used by Python scripts)</td>
+    <td>binary</td>
+  </tr>
+  <tr>
+    <td>.ini</td>
+    <td>Configuration files</td>
+    <td>text</td>
+  </tr>
+  <tr>
+    <td>.txt</td>
+    <td>Definition files</td>
+    <td>text</td>
+  </tr>
+</tbody></table>
